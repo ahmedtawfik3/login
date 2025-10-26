@@ -1,0 +1,13 @@
+.sec1 { height: 53vh ;
+background-color: #24353f;
+box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+width: 55%;}
+.sec1 h1 {color: #17a2b8;}
+::placeholder {color:#b6b6b6 !important ;}
+.sec1 button {border: 1px solid #17a2b8;
+color: #17a2b8;
+transition: all 0.3s;}
+.sec1 button:hover {
+background-color: #17a2b8 !important ;
+color: white;
+}
